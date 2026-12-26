@@ -1,2 +1,1 @@
-# restless-releases
-Restless DLL releases for Minecraft 26.3
+[Restless.dll](https://github.com/danielrustamow-commits/restless-releases/releases/latest/download/Restless.dll)
